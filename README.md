@@ -1,7 +1,14 @@
 # Essential AI Project
 
-這是藍夜的非官方實驗專案，原先為 Nothing OS 的 Essential AI 補丁構想預留。這裡目前沒有可安裝的補丁或正式發行版，與 Nothing 官方無關。
+為 Nothing 使用者做的非官方社群實驗。這裡探索如何把 Nothing 的 AI 體驗，接到日常使用的助理和 Android 工具上。
 
-## 相關專案
+## 從這裡開始
 
-**Dot Ruto Bridge** 是另一個 Android 副螢幕分享與操作實驗，基於 [Ruto-GLM](https://github.com/iamr0s/Ruto-GLM) 開發。感謝 **iamr0s** 與上游貢獻者。它不是 Nothing Essential AI 的補丁，也尚未在此儲存庫發布程式碼或 APK。
+- **想讓助理讀懂筆記？** [Nothing 的 Essential App](https://nothing.community/d/65479) 已有官方 MCP，可讓相容的助理查詢錄音與逐字稿。比如，會議結束後直接問助理：「我們剛剛答應要做什麼？」
+- **想讓助理在手機上動手？** **Dot Ruto Bridge** 探索的是另一條路：由你開啟分享，讓助理讀取、操作 Android 副螢幕，你可以看著它操作，也能隨時停止。它從 Nothing 手機的使用情境出發，但並非 Nothing 專用；其他 Android 裝置的相容性仍待驗證。
+
+這兩條路都用 MCP，但目前是獨立入口，沒有直接整合。這個儲存庫是專案入口，尚未提供程式碼、APK 或正式發行版。
+
+## 致謝
+
+Dot Ruto Bridge 基於 [Ruto-GLM](https://github.com/iamr0s/Ruto-GLM)。感謝 iamr0s 與上游貢獻者。本專案與 Nothing 官方無關。
